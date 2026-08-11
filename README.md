@@ -1,4 +1,4 @@
-# 🍩 Clasificación de Personajes de Los Simpsons con Redes Neuronales Convolucionales (CNN)
+# Clasificación de Personajes de Los Simpsons con Redes Neuronales Convolucionales (CNN)
 
 Proyecto de **Deep Learning y Visión por Computador** orientado a la clasificación automática de imágenes de **18 personajes de la serie *Los Simpsons*** mediante Redes Neuronales Convolucionales (**CNN**).
 
